@@ -1,0 +1,83 @@
+{
+  "paired": {
+    "cases": [
+      {
+        "observation": "mixup",
+        "teaching": "timeline",
+        "practice": "beforeAfter",
+        "localPresentation": "choose",
+        "roleDurationsMs": [
+          2863,
+          683,
+          1577
+        ],
+        "totalMs": 5123
+      },
+      {
+        "observation": "explained",
+        "teaching": "transferHint",
+        "practice": "beforeAfter",
+        "localPresentation": "produce",
+        "roleDurationsMs": [
+          1025,
+          922,
+          723
+        ],
+        "totalMs": 2670
+      }
+    ]
+  },
+  "ada": {
+    "timeline": [
+      {
+        "ms": 12617
+      },
+      {
+        "ms": 14442
+      },
+      {
+        "ms": 16050
+      },
+      {
+        "ms": 18855
+      },
+      {
+        "ms": 20864
+      },
+      {
+        "ms": 23287
+      },
+      {
+        "ms": 26201
+      },
+      {
+        "ms": 29260
+      }
+    ],
+    "decisions": [
+      {
+        "observed": "greet",
+        "teaching": "wait",
+        "practice": "askName",
+        "ms": [
+          845,
+          469,
+          617
+        ]
+      },
+      {
+        "observed": "ok",
+        "teaching": "ack",
+        "practice": "finish",
+        "ms": [
+          458,
+          780,
+          999
+        ]
+      }
+    ]
+  },
+  "qa": {
+    "observedMs": 693
+  }
+}

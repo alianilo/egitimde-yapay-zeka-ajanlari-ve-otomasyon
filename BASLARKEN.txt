@@ -1,0 +1,46 @@
+EĞİTİMDE YAPAY ZEKA AJANLARI VE OTOMASYON
+1711301 · Final projesi · Yaren Güley ve Ali Anıl Öney
+
+Önce ZIP dosyasının tamamını çıkarın. HTML dosyalarını aynı klasörde tutun.
+Dosyaları güncel bir masaüstü tarayıcısında açın. Kurulum gerekmez.
+
+1. SUNUM
+Sunum.html dosyasını açın. F tuşuyla tam ekrana geçin.
+Sağ ve sol oklar sayfaları değiştirir. B ile bölüm seçilir.
+N ile metin ve kaynaklar açılır. Esc etkin deneyi durdurur.
+L tuşu Luna’ya, R Ada’ya, S Selin’e götürür.
+
+2. SINIFTA GÖSTERİM
+8. sayfada örnek A ve B’yi sırayla çalıştırın. “Luna’ya sor”u deneyin.
+9. sayfada “Ücretsiz prova”yı başlatın. Metin hazır olduktan sonra
+“Sözü Ada’ya ver”i seçin. İkinci turda “Otomatik”i deneyin.
+10. sayfada provayı oynatın. Ses bitince akışı tekrar inceleyin.
+Sesi dinlemek için düğmeye kendiniz basın. İşletim sisteminin sesini
+ve ses çıkışını sunumdan önce kontrol edin.
+
+3. BAĞIMSIZ DENEY
+Demo.html dosyasında dört ajan senaryosunu karşılaştırın.
+Söz sırasını değiştirin. 80 ile 60 puanı deneyin. İkinci puanı
+60,01 yapın, sonra silin. Tekrar, ilerle ve bekle sonuçlarını karşılaştırın.
+
+4. KONUŞMACI
+Konusmaci.html dosyasını ikinci ekranda açın. Başlat düğmesine
+ilk cümlede basın. Slayt ve konuşmacı sayfalarını elle ilerletin.
+Sunum 13 dakika 30 saniye, soru-cevap 5 dakika olarak planlandı.
+Konusma.pdf ve Konusma.docx tam metni içerir. Kart.pdf tek sayfalıktır.
+
+5. YEDEK PLAN VE RAPOR
+Görüntü veya ses sorunu olursa Sunum.pdf dosyasını ve Demo.html
+içindeki sessiz deneyleri kullanın. Akademik çalışma Rapor.pdf dosyasındadır.
+Paylaşılan HTML sürümü hazır örnek ve ses kullanır. Model hesabı,
+internet bağlantısı, kamera veya mikrofon gerektirmez.
+
+6. PYTHON
+Python 3.10 veya üzeriyle bu klasörde çalıştırın.
+python python/akis.py --ornek bagimsiz --otomatik --puanlar 80 60.01
+python -m unittest discover -s python -v
+İş akışı Python ile sunulur. Ölçüm verisi n8n içe aktarma dosyası değildir.
+
+Proje ve ayrıntılı kullanım
+https://github.com/alianilo/egitimde-yapay-zeka-ajanlari-ve-otomasyon
+
