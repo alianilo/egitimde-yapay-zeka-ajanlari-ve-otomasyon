@@ -2,7 +2,7 @@
 
 **1711301 · Final projesi** &nbsp; | &nbsp; Yaren Güley ve Ali Anıl Öney &nbsp; | &nbsp; 2026
 
-**[Tüm dosyaları indir (ZIP)](https://github.com/alianilo/egitimde-yapay-zeka-ajanlari-ve-otomasyon/archive/refs/heads/main.zip)** &nbsp; · &nbsp; [Sunum PDF](Sunum.pdf) &nbsp; · &nbsp; [Proje raporu](Rapor.pdf) &nbsp; · &nbsp; [Python iş akışı](python/akis.py)
+**[Demoyu aç](https://hi-fi-prototip-production.up.railway.app/demo)** &nbsp; · &nbsp; **[Sunumu aç](https://hi-fi-prototip-production.up.railway.app/sunum)** &nbsp; · &nbsp; **[Tüm dosyaları indir (ZIP)](https://github.com/alianilo/egitimde-yapay-zeka-ajanlari-ve-otomasyon/archive/refs/heads/main.zip)** &nbsp; · &nbsp; [Sunum PDF](Sunum.pdf) &nbsp; · &nbsp; [Proje raporu](Rapor.pdf) &nbsp; · &nbsp; [Python iş akışı](python/akis.py)
 
 [![Sunumun açılış sayfası. Öğrencinin yardım isteği karşısında bir sonraki adımı kim seçer?](gorseller/acilis.jpg)](Sunum.pdf)
 
@@ -10,25 +10,28 @@ Bir öğrenci sınav sorusuna “Tekrar anlatır mısın?” diye karşılık ve
 
 Bu proje, **bir eğitim kararının nasıl oluştuğunu ve hangi koşullarda durdurulduğunu** gösterir. Öğrenci yanıtı üç ayrı rolde incelenir. Yazılım her önerinin yetki sınırını denetler. Sesli etkileşimde sözün ne zaman verileceğini, sınavda ise hangi puanların geçerli olduğunu ayrı kurallar belirler.
 
-## Üç dakikada deneyin
+## Demo ve sunum
 
-1. [ZIP dosyasını indirin](https://github.com/alianilo/egitimde-yapay-zeka-ajanlari-ve-otomasyon/archive/refs/heads/main.zip) ve klasörün tamamını çıkarın. GitHub'ın dosya önizlemesi HTML içindeki deneyleri çalıştırmaz.
-2. **`Demo.html`** dosyasını güncel bir tarayıcıda açın. **İpucunu yinele** ile **Yeni durum ver** seçeneklerini sırayla deneyin. Ardından **Yetkiyi aş** seçeneğiyle hatalı geçiş önerisini durdurun.
-3. **Söz sırası** sekmesinde olayları başlatın. Metin hazır olduğunda bekleyin ve **Sözü Ada’ya ver** düğmesine basın. Otomatik seçenekte aynı adımı yazılım yürütür.
-4. **Sınav kuralı** sekmesinde ikinci puanı `60`, `60,01` ve boş değer ile deneyin. Aynı ilk puanla üç ayrı sonuç görürsünüz.
-5. **`Sunum.html`** dosyasını açın. **L** tuşu Luna’ya, **R** Ada’ya, **S** Selin’e gider. Hazır sesleri oynatmak için **Ücretsiz prova** düğmesini kullanın.
+İki dosya birbirinden bağımsız çalışır. Yukarıdaki bağlantılardan doğrudan açabilir veya [GitHub arşivini indirip](https://github.com/alianilo/egitimde-yapay-zeka-ajanlari-ve-otomasyon/archive/refs/heads/main.zip) dosyaları çıkarabilirsiniz. İndirdiğiniz HTML dosyasını güncel Chrome veya Edge ile açın. GitHub’ın dosya önizlemesi uygulamayı çalıştırmaz.
 
-Demo tarayıcıda çalışır. Hesap açılması, paket kurulması veya API anahtarı gerekmez. Sunumun sesleri ve üç boyutlu sahneleri dosyanın içindedir. Ses için tarayıcıda oynatmayı kullanıcı başlatır.
+| Dosya | Kullanım |
+| --- | --- |
+| [Demo.html dosyasını indir](https://hi-fi-prototip-production.up.railway.app/Demo.html) | **Hi-Fi Prototip.** İlk derste 28 adımı deneyin. “Ajanları izle” ile kararların nasıl oluştuğunu görün. |
+| [Sunum.html dosyasını indir](https://hi-fi-prototip-production.up.railway.app/Sunum.html) | **16 bölümlük Three.js sunumu.** Ok tuşlarıyla ilerleyin. **L** Luna’yı, **R** Ada’yı, **S** Selin’i açar. |
 
-> **Gösterimin sınırı**  
-> Herkese açık sürüm, örnek ajan yanıtlarını ve önceden hazırlanmış sesleri kullanır. Örnek seçimi, akışın durması, söz sırası, puan hesabı ve animasyonlar tarayıcıda gerçekleşir. Mikrofon açılmaz ve dışarıya model isteği gönderilmez. Özel sunum sürümündeki gerçek model bağlantıları, hesaplar ve eğitim platformunun kaynak kodu bu depoda yer almaz.
+**Anahtarsız prova.** Demoda “Anahtarsız prova yap” seçeneğini kullanın. Sunum doğrudan ilk slaytta açılır. İndirilen dosyalarda hazır sesler, örnek yanıtlar ve animasyonlar internet olmadan da çalışır.
+
+**Canlı kullanım.** Demoda açılışta kendi OpenAI API anahtarınızı girin ve “Canlı derse geç” seçeneğini kullanın. Sunumda 8, 9 veya 10. bölümde canlı deneme başlattığınızda anahtar istenir. Her dosya kendi oturumunu açar. Railway hesabı veya yerel sunucu kurulumu gerekmez.
+
+Anahtar HTTPS üzerinden bağımsız Hi-Fi Prototip Railway servisine iletilir ve yalnızca oturum belleğinde tutulur. Çıkmak için sayfayı yenileyin veya kapatın. Canlı kullanım internet ve ilgili modellere erişim gerektirir. API ücretleri kendi OpenAI hesabınıza yansır. Anahtarınızı dosyaya, GitHub’a veya yanıt alanına yazmayın. Sesli denemede tarayıcı mikrofon izni ister.
 
 ## Dosya rehberi
 
 | Dosya | Kullanım |
 | --- | --- |
 | [Sunum.html](Sunum.html) | 16 bölümden oluşan Three.js sunumu. Etkileşimli sahneler, model örnekleri, ses provaları ve Python izleri. |
-| [Demo.html](Demo.html) | Ajan yetkisi, söz sırası ve puan eşiği için kısa deneyler. |
+| [Demo.html](Demo.html) | Hi-Fi Prototip ile ilk ders, sınıf içi uygulama ve ajan kararları. |
+| [Karar-Deneyleri.html](Karar-Deneyleri.html) | Ajan yetkisi, söz sırası ve puan eşiği için kısa deneyler. |
 | [Sunum.pdf](Sunum.pdf) | 16 slaydın metinleri aranabilir ve proje bağlantıları tıklanabilir kopyası. |
 | [Rapor.pdf](Rapor.pdf) | *Mesleki İngilizce Öğretiminde Yapay Zekâ Ajanlarının ve Otomasyonun Kullanımı*. Araştırma problemi, tasarım, yöntem ve değerlendirme çerçevesi. |
 | [Python dosyaları](python/) | İş akışı, karar kuralları, söz sırası, testler ve slaytlardaki beş kısa program. |
@@ -73,7 +76,7 @@ flowchart TD
 | **Realtime · Ada** | Konuşmanın başlaması, sessizlik, metin, izin ve sesli yanıtı ayrı olaylar olarak işler. | 9. sayfada bir tur elle izinle, bir tur otomatik ilerler. |
 | **Live · Selin** | Serbest konuşmada sesi ve olayları tarayıcıya taşır. Tarayıcı ses örnekleriyle avatarın ağız hareketlerini eşler. | 10. sayfada ses, altyazı ve yüz hareketleri dokuz düğümde izlenir. |
 
-Üç ajan ile üç teknoloji farklı kavramlardır. Örneğin bağımsız bir sesli soru için üç ayrı değerlendirme isteği açılmaz. Yetkili prototipte metin isteklerini sunucu yürütür. Sesli oturumda WebRTC ses aktarımını, olay kanalı ise konuşma sırasına ilişkin bildirimleri taşır. Düğüm görünümü uygulamanın gözlediği olayları gösterir. Modelin iç muhakemesine erişim sağlamaz.
+Üç ajan ile üç teknoloji farklı kavramlardır. Örneğin bağımsız bir sesli soru için üç ayrı değerlendirme isteği açılmaz. Canlı denemede metin isteklerini Hi-Fi Prototip sunucusu yürütür. Sesli oturumda WebRTC ses aktarımını, olay kanalı ise konuşma sırasına ilişkin bildirimleri taşır. Düğüm görünümü uygulamanın gözlediği olayları gösterir. Modelin iç muhakemesine erişim sağlamaz.
 
 ## Python ile iş akışını çalıştırın
 
@@ -127,11 +130,10 @@ Süreler üç model çağrısının toplamıdır. Ses bağlantısını kurma vey
 
 **Kısayollar** &nbsp; ← → sayfa · Boşluk oynat/duraklat · B bölümler · N konuşmacı notları · F tam ekran · Esc etkin deneyi durdur.
 
-**Yedek plan** &nbsp; Bağlantı olmasa da ZIP içindeki HTML dosyaları açılır. Üç boyutlu görüntü veya ses kullanılamıyorsa [slayt PDF’sini](Sunum.pdf) açın. 8–10. sayfalardaki örnekleri `Demo.html` üzerinden ses gerektirmeyen karar deneyleriyle birlikte gösterin.
+**Yedek plan** &nbsp; Bağlantı olmasa da ZIP içindeki HTML dosyaları açılır. Üç boyutlu görüntü veya ses kullanılamıyorsa [slayt PDF’sini](Sunum.pdf) açın. 8–10. sayfalardaki örnekleri `Karar-Deneyleri.html` üzerinden ses gerektirmeyen karar deneyleriyle birlikte gösterin.
 
 ## Kapsam ve kaynaklar
 
-Proje raporunda öğretim tasarımı ve akademik kaynakça, sunumun **N** ile açılan notlarında ise ilgili teknik referanslar bulunur. Paylaşılan sürüm yalnızca bu final projesi için gereken örnekleri içerir. Gerçek öğrenci kayıtları, kişisel iletişim bilgileri, canlı servis adresleri ve erişim anahtarları yayımlanmamıştır.
+Proje raporunda öğretim tasarımı ve akademik kaynakça, sunumun **N** ile açılan notlarında ise ilgili teknik referanslar bulunur. Paylaşılan sürüm yalnızca bu final projesi için gereken örnekleri içerir. Depoda gerçek öğrenci kayıtları, kişisel iletişim bilgileri, erişim anahtarları ve eğitim platformunun kaynak kodu yer almaz.
 
 Kullanılan üçüncü taraf bileşenlerin lisans metinleri [Three.js](lisanslar/THREE-LICENSE.txt), [fflate](lisanslar/fflate-MIT.txt) ve [Manrope](lisanslar/Manrope-SIL.txt) için ayrı dosyalarda yer alır.
-

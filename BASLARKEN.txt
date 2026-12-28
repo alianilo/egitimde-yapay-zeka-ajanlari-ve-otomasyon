@@ -1,8 +1,23 @@
 EĞİTİMDE YAPAY ZEKA AJANLARI VE OTOMASYON
 1711301 · Final projesi · Yaren Güley ve Ali Anıl Öney
 
-Önce ZIP dosyasının tamamını çıkarın. HTML dosyalarını aynı klasörde tutun.
-Dosyaları güncel bir masaüstü tarayıcısında açın. Kurulum gerekmez.
+İki HTML dosyasını ayrı ayrı açabilirsiniz. ZIP indirdiyseniz önce dosyaları çıkarın.
+Chrome veya Edge kullanın. Kurulum gerekmez.
+
+DEMO · Hİ-Fİ PROTOTİP
+https://hi-fi-prototip-production.up.railway.app/demo
+Demo.html dosyasını açın. Kendi OpenAI API anahtarınızı girin veya
+“Anahtarsız prova yap”ı seçin. Ücretli deneme için “Canlı derse geç”i seçin.
+
+SUNUM
+https://hi-fi-prototip-production.up.railway.app/sunum
+Sunum.html doğrudan ilk slaytı açar. Canlı deneme isterseniz 8, 9 veya
+10. bölümde anahtarınızı girin. Hazır provalar anahtar gerektirmez.
+
+Anahtar HTTPS üzerinden bağımsız Hi-Fi Prototip Railway servisine iletilir.
+Yalnızca oturum belleğinde tutulur. Sekmeyi kapatarak veya sayfayı
+yenileyerek çıkabilirsiniz. Canlı kullanım kendi OpenAI hesabınıza yansır.
+Sesli görüşme için mikrofon izni gerekir.
 
 1. SUNUM
 Sunum.html dosyasını açın. F tuşuyla tam ekrana geçin.
@@ -19,7 +34,7 @@ Sesi dinlemek için düğmeye kendiniz basın. İşletim sisteminin sesini
 ve ses çıkışını sunumdan önce kontrol edin.
 
 3. BAĞIMSIZ DENEY
-Demo.html dosyasında dört ajan senaryosunu karşılaştırın.
+Karar-Deneyleri.html dosyasında dört ajan senaryosunu karşılaştırın.
 Söz sırasını değiştirin. 80 ile 60 puanı deneyin. İkinci puanı
 60,01 yapın, sonra silin. Tekrar, ilerle ve bekle sonuçlarını karşılaştırın.
 
@@ -28,10 +43,9 @@ Sunum 13 dakika 30 saniye, soru-cevap 5 dakika olarak planlandı.
 Kart.pdf dosyasında tek sayfalık zaman ve geçiş rehberini bulabilirsiniz.
 
 5. YEDEK PLAN VE RAPOR
-Görüntü veya ses sorunu olursa Sunum.pdf dosyasını ve Demo.html
+Görüntü veya ses sorunu olursa Sunum.pdf dosyasını ve Karar-Deneyleri.html
 içindeki sessiz deneyleri kullanın. Akademik çalışma Rapor.pdf dosyasındadır.
-Paylaşılan HTML sürümü hazır örnek ve ses kullanır. Model hesabı,
-internet bağlantısı, kamera veya mikrofon gerektirmez.
+İndirilen dosyalardaki provaları internet bağlantısı olmadan çalıştırabilirsiniz.
 
 6. PYTHON
 Python 3.10 veya üzeriyle bu klasörde çalıştırın.
@@ -41,4 +55,3 @@ python -m unittest discover -s python -v
 
 Proje ve ayrıntılı kullanım
 https://github.com/alianilo/egitimde-yapay-zeka-ajanlari-ve-otomasyon
-
