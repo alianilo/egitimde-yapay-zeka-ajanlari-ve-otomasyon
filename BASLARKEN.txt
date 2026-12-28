@@ -23,11 +23,9 @@ Demo.html dosyasında dört ajan senaryosunu karşılaştırın.
 Söz sırasını değiştirin. 80 ile 60 puanı deneyin. İkinci puanı
 60,01 yapın, sonra silin. Tekrar, ilerle ve bekle sonuçlarını karşılaştırın.
 
-4. KONUŞMACI
-Konusmaci.html dosyasını ikinci ekranda açın. Başlat düğmesine
-ilk cümlede basın. Slayt ve konuşmacı sayfalarını elle ilerletin.
+4. SUNUM SÜRESİ
 Sunum 13 dakika 30 saniye, soru-cevap 5 dakika olarak planlandı.
-Konusma.pdf ve Konusma.docx tam metni içerir. Kart.pdf tek sayfalıktır.
+Kart.pdf dosyasında tek sayfalık zaman ve geçiş rehberini bulabilirsiniz.
 
 5. YEDEK PLAN VE RAPOR
 Görüntü veya ses sorunu olursa Sunum.pdf dosyasını ve Demo.html

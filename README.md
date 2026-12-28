@@ -2,7 +2,7 @@
 
 **1711301 · Final projesi** &nbsp; | &nbsp; Yaren Güley ve Ali Anıl Öney &nbsp; | &nbsp; 2026
 
-**[Tüm dosyaları indir (ZIP)](https://github.com/alianilo/egitimde-yapay-zeka-ajanlari-ve-otomasyon/archive/refs/heads/main.zip)** &nbsp; · &nbsp; [Sunum PDF](Sunum.pdf) &nbsp; · &nbsp; [Proje raporu](Rapor.pdf) &nbsp; · &nbsp; [Python iş akışı](python/akis.py) &nbsp; · &nbsp; [Konuşma metni](Konusma.pdf)
+**[Tüm dosyaları indir (ZIP)](https://github.com/alianilo/egitimde-yapay-zeka-ajanlari-ve-otomasyon/archive/refs/heads/main.zip)** &nbsp; · &nbsp; [Sunum PDF](Sunum.pdf) &nbsp; · &nbsp; [Proje raporu](Rapor.pdf) &nbsp; · &nbsp; [Python iş akışı](python/akis.py)
 
 [![Sunumun açılış sayfası. Öğrencinin yardım isteği karşısında bir sonraki adımı kim seçer?](gorseller/acilis.jpg)](Sunum.pdf)
 
@@ -32,8 +32,6 @@ Demo tarayıcıda çalışır. Hesap açılması, paket kurulması veya API anah
 | [Sunum.pdf](Sunum.pdf) | 16 slaydın metinleri aranabilir ve proje bağlantıları tıklanabilir kopyası. |
 | [Rapor.pdf](Rapor.pdf) | *Mesleki İngilizce Öğretiminde Yapay Zekâ Ajanlarının ve Otomasyonun Kullanımı*. Araştırma problemi, tasarım, yöntem ve değerlendirme çerçevesi. |
 | [Python dosyaları](python/) | İş akışı, karar kuralları, söz sırası, testler ve slaytlardaki beş kısa program. |
-| [Konusmaci.html](Konusmaci.html) | Ayrı ekranda yazı boyutu ayarlanabilen konuşmacı metni, süre sayacı ve sahne yönergeleri. |
-| [Konusma.pdf](Konusma.pdf) · [Konusma.docx](Konusma.docx) | Her slayt için söylenecekler, ekranda yapılacaklar, sınıfa soru ve geçiş cümlesi. |
 | [Kart.pdf](Kart.pdf) | Sunum sırasında kullanılabilecek tek sayfalık zaman ve geçiş kartı. |
 | [Ölçüm verisi](veri/deneyler.json) | Önceki teknik denemelerden karar kodları ve milisaniye değerleri. |
 | [BASLARKEN.txt](BASLARKEN.txt) | Hızlı başlatma ve aksaklık durumunda izlenecek yol. |
